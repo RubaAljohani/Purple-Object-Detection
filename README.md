@@ -32,7 +32,7 @@ The task was fufilled using:
 
 The first image contains one purple flower. It was used to test whether the program could detect a clear purple object.
 
-<img src="purple_object.png" width="350" alt="Purple flower input image">
+<img src="purple_object.jpg" width="350" alt="Purple flower input image">
 
 ### Mixed Objects
 
@@ -40,7 +40,7 @@ The second image contains objects with different colors. Only one of the objects
 
 This image was used to test if the program could distinguish the purple object from the other colors.
 
-<img src="mixed_objects.png" width="350" alt="Mixed colored objects input image">
+<img src="mixed_objects.jpg" width="350" alt="Mixed colored objects input image">
 
 ### No Purple Object
 
@@ -48,7 +48,7 @@ The third image does not contain any purple objects.
 
 It was used to check whether the program would correctly return zero detections when the target color wasn't seen.
 
-<img src="no_purple_object.png" width="350" alt="Input image without purple objects">
+<img src="no_purple_object.jpg" width="350" alt="Input image without purple objects">
 
 ## Method
 
@@ -87,9 +87,9 @@ The program did not draw any bounding boxes in the third image because no purple
 The repository includes:
 
 - `opencv_purple_object_detection.ipynb`
-- `purple_object.png`
-- `mixed_objects.png`
-- `no_purple_object.png`
+- `purple_object.jpg`
+- `mixed_objects.jpg`
+- `no_purple_object.jpg`
 - `result_purple_object.png`
 - `result_mixed_objects.png`
 - `result_no_purple_object.png`
